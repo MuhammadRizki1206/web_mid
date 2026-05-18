@@ -1,0 +1,486 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  padding-top: 70px;
+}
+
+/* ===== CONTAINER ===== */
+.content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  z-index: 1000;
+}
+
+.navbar h1 {
+  color: #fff;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.navbar a {
+  color: #ddd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ff8c00;
+}
+
+/* ===== HERO ===== */
+.hero {
+  height: 92vh;
+  background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: white;
+  text-align: center;
+}
+
+.small-hero {
+  height: 50vh;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero h2 {
+  font-size: 48px;
+  font-weight: 600;
+}
+
+.hero p {
+  margin-top: 10px;
+  opacity: 0.9;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #ff8c00;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #e67600;
+  transform: scale(1.05);
+}
+
+/* ===== CARDS ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.card .price {
+  color: #ff8c00;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.card .desc {
+  font-size: 13px;
+  color: #777;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.card:hover img {
+  transform: scale(1.08);
+}
+
+/* ===== FEATURE ===== */
+.feature {
+  display: flex;
+  justify-content: space-around;
+  background: #111;
+  color: white;
+  padding: 40px 20px;
+}
+
+/* ===== MENU GRID ===== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.menu-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.menu-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: 0.3s;
+}
+
+.menu-item:hover img {
+  transform: scale(1.1);
+}
+
+.menu-info {
+  position: absolute;
+  bottom: 0;
+  padding: 15px;
+  color: white;
+  width: 100%;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+th {
+  background: #ff8c00;
+  color: white;
+}
+
+th, td {
+  padding: 14px;
+  text-align: center;
+}
+
+tr:hover {
+  background: #fafafa;
+}
+
+/* ===== FORM ===== */
+.form-container {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 450px;
+  margin: auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #ff8c00;
+}
+
+/* ===== BUTTON ===== */
+button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ff8c00;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e67600;
+}
+
+/* ===== ABOUT LAYOUT ===== */
+.about {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+/* TEXT SIDE */
+.about-text {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+/* TITLE */
+.about-text h3 {
+  color: #ff8c00;
+  margin-bottom: 10px;
+}
+
+/* PARAGRAPH */
+.about-text p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* LIST */
+.about-text ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.about-text li {
+  margin-bottom: 8px;
+}
+
+/* SIDEBAR CARD */
+.about-card {
+  background: linear-gradient(135deg, #ff8c00, #ff5e00);
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ICON TITLE */
+.about-card h4 {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* TEXT */
+.about-card p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* HOVER */
+.about-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* ===== TEAM GRID ===== */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+/* ===== CARD WRAPPER ===== */
+.team-card {
+  perspective: 1000px;
+}
+
+/* ===== INNER (FLIP ENGINE) ===== */
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 260px;
+  transform-style: preserve-3d;
+  transition: transform 0.6s;
+}
+
+/* HOVER FLIP */
+.team-card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+/* ===== FRONT & BACK ===== */
+.card-front, .card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  backface-visibility: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FRONT */
+.card-front {
+  background: white;
+}
+
+/* FRONT IMAGE */
+.card-front img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* BACK */
+.card-back {
+  background: white;
+  color: black;
+  transform: rotateY(180deg);
+  padding: 20px;
+  text-align: center;
+}
+.card-back h4 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  opacity: 0.9;
+}
+
+.card-back p {
+  font-size: 14px;
+  font-weight: 500;
+}
+/* TEXT */
+.card-back p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* ===== CTA ===== */
+.cta {
+  text-align: center;
+  padding: 60px 20px;
+  background: #111;
+  color: white;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #111;
+  color: #aaa;
+  padding-top: 50px;
+}
+
+/* CONTAINER */
+.footer-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 0 20px 40px;
+}
+
+/* BRAND */
+.footer-brand h2 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* LINKS */
+.footer-links h4,
+.footer-social h4 {
+  color: white;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  display: block;
+  color: #aaa;
+  text-decoration: none;
+  margin-bottom: 6px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #ff8c00;
+}
+
+/* SOCIAL ICONS */
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 18px;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ff8c00;
+  transform: translateY(-3px);
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid #222;
+  font-size: 14px;
+}
